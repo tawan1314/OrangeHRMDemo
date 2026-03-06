@@ -1,0 +1,121 @@
+{
+    "MainMenuOptions": {
+        "Admin": [
+            "User Management",
+            "Job",
+            "Organization",
+            "Qualifications",
+            "Nationalities",
+            "Corporate Branding",
+            "Configuration"
+        ],
+        "PIM": [
+            "Configuration",
+            "Employee List",
+            "Add Employee",
+            "Reports"
+        ],
+        "Leave": [
+            "Apply",
+            "My Leave",
+            "Entitlements",
+            "Reports",
+            "Configure",
+            "Leave List",
+            "Assign Leave"
+        ],
+        "Time": [
+            "Timesheets",
+            "Attendance",
+            "Reports",
+            "Project Info"
+        ],
+        "Recruitment": [
+            "Candidates",
+            "Vacancies"
+        ],
+        "Performance": [
+            "Configure",
+            "Manage Reviews",
+            "My Trackers",
+            "Employee Trackers"
+        ],
+        "Claim": [
+            "Configuration",
+            "Submit Claim",
+            "My Claims",
+            "Employee Claims",
+            "Assign Claim"
+        ]
+    },
+    "SubMenuOptions": {
+        "UserManagement": [
+            "Users"
+        ],
+        "Job": [
+            "Job Titles",
+            "Pay Grades",
+            "Employment Status",
+            "Job Categories",
+            "Work Shifts"
+        ],
+        "Organization": [
+            "General Information",
+            "Locations",
+            "Structure"
+        ],
+        "Qualifications": [
+            "Skills",
+            "Education",
+            "Licenses",
+            "Languages",
+            "Memberships"
+        ],
+        "Configuration": [
+            "Email Configuration",
+            "Email Subscriptions",
+            "Localization",
+            "Language Packages",
+            "Modules",
+            "Social Media Authentication",
+            "Register OAuth Client",
+            "LDAP Configuration",
+            "Optional Fields",
+            "Custom Fields",
+            "Data Import",
+            "Reporting Methods",
+            "Termination Reasons",
+            "Events",
+            "Expense Types"
+        ],
+        "Leave": [
+            "Add Entitlements",
+            "Employee Entitlements",
+            "My Entitlements"
+        ],
+        "Reports": [
+            "Leave Entitlements and Usage Report",
+            "My Leave Entitlements and Usage Report"
+        ],
+        "Configure": [
+            "Leave Period",
+            "Leave Types",
+            "Work Week",
+            "Holidays"
+        ],
+        "Timesheets": [
+            "My Timesheets",
+            "Employee Timesheets"
+        ],
+        "Attendance": [
+            "My Records",
+            "Punch In/Out",
+            "Employee Records",
+            "Configuration"
+        ],
+        "ProjectInfo": [
+            "Customers",
+            "Projects"
+        ]
+    }
+}
